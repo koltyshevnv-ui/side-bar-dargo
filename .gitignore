@@ -1,0 +1,30 @@
+# Build output
+build/
+out/
+gen/
+
+# APK and signing artifacts
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.pk8
+*.pem
+*.der
+
+# Keys
+plat.pk8
+plat.pem
+*.key
+*.p12
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs and temp
+*.log
+_logs/
+*.tmp
+*.bak

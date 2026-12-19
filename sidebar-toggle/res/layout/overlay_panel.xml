@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ru.dargo.sidebar.toggle.SwipeFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlay_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <!-- Панель шириной 100dp. В скрытом состоянии сдвинута за левый край
+         (translationX = -100dp), а окно сужено до зоны захвата 40dp. -->
+    <LinearLayout
+        android:id="@+id/panel_content"
+        android:layout_width="100dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/panel_bg_gradient"
+        android:padding="6dp">
+
+        <!-- Отступ сверху на высоту Status Bar: иконки не заходят на верхнюю панель -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="80dp" />
+
+        <ImageButton
+            android:id="@+id/btn_apps"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="4dp"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_apps_button_selector" />
+
+        <ImageButton
+            android:id="@+id/btn_car"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="4dp"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_car_button_selector" />
+
+        <ImageButton
+            android:id="@+id/btn_music"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="4dp"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_music_button_selector" />
+
+        <ImageButton
+            android:id="@+id/btn_navi"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="4dp"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_navi_button_selector" />
+
+        <ImageButton
+            android:id="@+id/btn_home"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="4dp"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_buttom_selector" />
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/dock_home_back_button_selector" />
+
+    </LinearLayout>
+
+</ru.dargo.sidebar.toggle.SwipeFrameLayout>

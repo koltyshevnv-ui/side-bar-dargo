@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Фон оверлей-панели. Градиент занимает область ниже Status Bar (отступ 80dp сверху):
+     в центре — #CC161616, к верху (не доходя 80dp до верха экрана) и к низу плавно
+     растворяется до полной прозрачности. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="80dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:type="linear"
+                android:startColor="#00161616"
+                android:centerColor="#CC161616"
+                android:endColor="#00161616" />
+        </shape>
+    </item>
+</layer-list>
