@@ -77,4 +77,18 @@ java -cp d8.jar com.android.tools.r8.D8 --lib android.jar --min-api 28 --output 
 
 Исходный код приложения: Apache License Version 2.0 — см. [LICENSE](LICENSE).
 
+HEAD
 Системные компоненты прошивки: распространяются согласно лицензии производителя прошивки.
+
+Иконки кнопок панели: Material Design Icons (© Google), распространяются по Apache License 2.0. Векторные drawable в `sidebar-toggle/res/drawable/md_*.xml`.
+
+Системные компоненты прошивки: распространяются согласно лицензии производителя прошивки.
+
+# LICENSE
+
+Проект распространяется по лицензии **Apache License 2.0** — полный текст см. в файле [`LICENSE`](LICENSE).
+
+ **Дисклеймер.** Данный оверлей не является официальным продуктом GWM или Android (Google). Проект создан независимым автором и никак не связан с Great Wall Motor и с проектом Android Open Source Project. AOSP и компоненты платформы распространяются по лицензии Apache 2.0 (© The Android Open Source Project). Названия GWM и Android принадлежат их правообладателям и используются исключительно для указания совместимости. Программное обеспечение предоставляется «как есть», без каких-либо гарантий; автор не несёт ответственности за любой ущерб, связанный с использованием оверлея.
+
+**Disclaimer (English).** This overlay is not an official product of GWM or Android (Google). The project is created by an independent author and is in no way affiliated with Great Wall Motor or the Android Open Source Project. AOSP and platform components are distributed under the Apache License 2.0 (© The Android Open Source Project). The names GWM and Android are trademarks of their respective owners and are used solely to indicate compatibility. This software is provided "as is", without warranty of any kind; the author shall not be liable for any damages arising from the use of this overlay.
+ f09764d (Замена иконок панели на Material Design Icons (Apache 2.0))
